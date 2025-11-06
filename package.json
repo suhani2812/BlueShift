@@ -1,0 +1,21 @@
+{
+  "name": "blueshift",
+  "displayName": "BlueShift",
+  "description": "smart and space-inspired",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "BlueShift",
+        "uiTheme": "hc-black",
+        "path": "./themes/BlueShift-color-theme.json"
+      }
+    ]
+  }
+}
